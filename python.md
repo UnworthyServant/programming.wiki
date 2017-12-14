@@ -12,3 +12,11 @@
 ### Google Stype Guide
 * Files and Sockets
 * Strings
+* Default Iterators and Operators
+* Properties
+* True/False evaluations
+* Main
+* Function and Method Decorators
+
+
+
