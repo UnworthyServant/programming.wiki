@@ -17,6 +17,8 @@
 * True/False evaluations
 * Main
 * Function and Method Decorators
+* Naming
+
 
 
 
