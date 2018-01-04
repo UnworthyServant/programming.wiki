@@ -1,4 +1,5 @@
 * Tutorial: https://git-scm.com/docs/gittutorial
+* User manual: https://git-scm.com/docs/user-manual.html
 
 ### The Git object database
 * Every object in the Git history is stored under a 40-digit hex name, which is the SHA-1 hash of the object’s contents.
@@ -53,5 +54,45 @@ git clone ./tuto/.git/ tuto4
 git checkout
 # Branch
 git checkout -b mybranch
+
+# Change history
+git commit --amend -m "test amend"
+
+# Merge
+git merge -m "Merge work in mybranch" mybranch
+git show-branch --topo-order --more=1 master mybranch
+git show-branch master mybranch
+git merge -m "Merge upstream changes." master
+# Merge from remote repo
+git pull ../tuto
+git config remote.tuto-local.url ../tuto
+git pull tuto-local
+# Undo
+git merge --abort
+
+# Publishing
+GIT_DIR=tuto-git.git git init
+git push <public-host>:/path/to/tuto-git master
+
+# Packaging
+git repack
+git count-objects
+
+# Health check
+git fsck
+
+# Patch
+git format-patch origin
+git am
+# Keeping a patch series up to date using git rebase
+git checkout mywork
+git rebase origin
+git rebase --continue
+git rebase --abort
+# Reordering or selecting from a patch series
+git format-patch origin
+git reset --hard origin
+git am *.patch
+
 ```
 
