@@ -31,6 +31,7 @@ git config -l
 git config --get remote.origin.url
 
 git log --since="2 weeks ago"
+git log -2 -p
 git show HEAD
 git show HEAD~2
 
