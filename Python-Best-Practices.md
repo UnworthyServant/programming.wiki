@@ -1,3 +1,4 @@
+* Start debug when exception: import pdb; pdb.set_trace()
 * *args and **kwargs
 * Generator
   * Iterable: `__iter__, __getitem__`
