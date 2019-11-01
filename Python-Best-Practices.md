@@ -1,3 +1,10 @@
+* sorted(x.items(), key=lambda item: item[1], reverse=True)
+* enumerate, reversed, zip(x,y), zip(*x)
+* merge dict: x={'u':1};y={'v':2};z={**x,**y,{'w':4}}
+* swap: x,y=y,x
+* multi assignment: x,*y,z=2,4,8,9
+* import this, Zen
+* chained assignment, comparison
 * Start debug when exception: import pdb; pdb.set_trace()
 * *args and **kwargs
 * Generator
