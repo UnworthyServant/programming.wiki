@@ -1,3 +1,5 @@
+* find index of max: x=[2,1,4,16,8];max((item, i) for i, item in enumerate(x))[1]
+* raw and formatted: fr'u \ n v w={2 + 8}'
 * sorted(x.items(), key=lambda item: item[1], reverse=True)
 * enumerate, reversed, zip(x,y), zip(*x)
 * merge dict: x={'u':1};y={'v':2};z={**x,**y,{'w':4}}
