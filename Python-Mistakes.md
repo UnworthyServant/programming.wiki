@@ -1,0 +1,3 @@
+* **Misusing expressions as defaults for function arguments**. 
+def foo(bar=[]):...
+the default value for a function argument is only evaluated once, at the time that the function is defined
