@@ -3,6 +3,7 @@
 * Register plugins
 * decorate methods of a class. E.g. @property, @classmethod, @staticmethod
 * Decorators with arguments
+* Stateful decorators
 
 
 ### Use cases
