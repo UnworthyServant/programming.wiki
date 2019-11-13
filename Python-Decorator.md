@@ -1,5 +1,14 @@
 * decorators wrap a func, modifying its behavior.
 * Apply a decorator to a standard lib func. Math.factorial = debug(math.factorial)
+* Register plugins
+* decorate methods of a class. E.g. @property, @classmethod, @staticmethod
+* Decorators with arguments
+
+
+### Use cases
+* timing functions
+* debugging code
+* slowing down code
 
 ### boilerplate template
 ```
