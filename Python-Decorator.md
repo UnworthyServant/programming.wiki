@@ -24,5 +24,26 @@ def decorator(func):
         return value
     return wrapper_decorator
 ```
+
+### Classes as decorators
+a typical implementation of a decorator class needs to implement `__init__()` and `__call__()`
+```
+import functools
+
+class CountCalls:
+    def __init__(self, func):
+        functools.update_wrapper(self, func)
+        self.func = func
+        self.num_calls = 0
+
+    def __call__(self, *args, **kwargs):
+        self.num_calls += 1
+        print(f"Call {self.num_calls} of {self.func.__name__!r}")
+        return self.func(*args, **kwargs)
+
+@CountCalls
+def say_whee():
+    print("Whee!")
+```
 ### Reference
 * https://realpython.com/primer-on-python-decorators/
