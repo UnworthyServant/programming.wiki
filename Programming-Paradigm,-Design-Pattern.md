@@ -1,6 +1,10 @@
+### Terms
 * **Paradigm**: a style or approach to programming
 * **Design Pattern**: tried and tested solution to common cases.
 * **Higher-order function**: takes a function as an argument, or return a function.
+
+### Principles, Best Practiced
+* **DRY**: Don'T repeat yourself
 
 ### Library vs Framework 
 * The key difference is "Inversion of Comtrol". When you call a method from a **library**, you are in control. But with a **framework**, the control is inverted: the framework calls you.
