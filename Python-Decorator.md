@@ -4,6 +4,9 @@
 * decorate methods of a class. E.g. @property, @classmethod, @staticmethod
 * Decorators with arguments
 * Stateful decorators
+* Classes as decorators
+* Singleton (better implemented as a global variable in a module)
+
 
 
 ### Use cases
