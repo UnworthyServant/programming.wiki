@@ -1,3 +1,4 @@
+* Cache return values: @functools.lru_cache
 * Singleton (better implemented as a global variable in a module)
 * list, dict, set comprehension
 * find index of max: x=[2,1,4,16,8];max((item, i) for i, item in enumerate(x))[1]
