@@ -1,3 +1,4 @@
+* slice [start:end:step]
 * Cache return values: @functools.lru_cache
 * Singleton (better implemented as a global variable in a module)
 * list, dict, set comprehension
