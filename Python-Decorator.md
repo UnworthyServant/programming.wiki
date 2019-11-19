@@ -6,10 +6,8 @@
 * Stateful decorators
 * Classes as decorators
 * Singleton (better implemented as a global variable in a module)
-
-
-
-### Use cases
+* Cache return values
+* Adding info
 * timing functions
 * debugging code
 * slowing down code
@@ -48,5 +46,9 @@ class CountCalls:
 def say_whee():
     print("Whee!")
 ```
+
 ### Reference
 * https://realpython.com/primer-on-python-decorators/
+* python decorator lib: https://wiki.python.org/moin/PythonDecoratorLibrary
+* decorator module: https://github.com/micheles/decorator
+
