@@ -1,3 +1,6 @@
+* namedtuples is way shorter than defining class: 
+`from collections import namedtuple; c=namedtuple('name','age');
+c1=c('Joe',23);c1.name`
 * func arg unpacking: `tv=(1,0); def f(x,y); f(*tv);` or dict
 * slice `[start:end:step]`
 * Cache return values: @functools.lru_cache
