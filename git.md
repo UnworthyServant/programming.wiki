@@ -1,5 +1,10 @@
-* Tutorial: https://git-scm.com/docs/gittutorial
-* User manual: https://git-scm.com/docs/user-manual.html
+### Tips
+* rebase, branch, merge
+
+```
+git remote -v
+```
+
 
 ### The Git object database
 * Every object in the Git history is stored under a 40-digit hex name, which is the SHA-1 hash of the object’s contents.
@@ -95,4 +100,8 @@ git reset --hard origin
 git am *.patch
 
 ```
+### References
+* https://backlog.com/git-tutorial/
+* Tutorial: https://git-scm.com/docs/gittutorial
+* User manual: https://git-scm.com/docs/user-manual.html
 
