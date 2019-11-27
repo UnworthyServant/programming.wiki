@@ -1,3 +1,4 @@
+* parallel sort: d=sorted(zip(l1,l2)); l1,l2=zip(*d). zip_longest(). dict(zip(l1,l2)). adict.update(zip(l1,l2)). Loop over multi iterables
 * list(enumerate(list,1))
 * `from enum import Enum; class Spec(Enum); Spec(1);Spec['c'];Spec.c
 * Counter(f) occurrence
