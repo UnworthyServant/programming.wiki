@@ -1,3 +1,10 @@
+* list(enumerate(list,1))
+* `from enum import Enum; class Spec(Enum); Spec(1);Spec['c'];Spec.c
+* Counter(f) occurrence
+* deque double ended queue
+* OrderDict keeps its entries sorted as they're initially inserted.
+* defaultdict no need of key present
+* `__slot__` save mem
 * namedtuples is way shorter than defining class: 
 `from collections import namedtuple; c=namedtuple('name','age');
 c1=c('Joe',23);c1.name`
