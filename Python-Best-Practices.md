@@ -1,4 +1,4 @@
-
+* python -m timeit 'import sys'
 * @contextmanager def open(n): f=open(n); yield f; f.close()
 * coroutines: line=(yield)
 * for/else, not from break
