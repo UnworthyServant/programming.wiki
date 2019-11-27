@@ -1,3 +1,5 @@
+* typing: alias. The type T is consistent with type U if T is a subtype of U or either T or U is Any. 
+* issubclass(bool,int)
 * python -m timeit 'import sys'
 * @contextmanager def open(n): f=open(n); yield f; f.close()
 * coroutines: line=(yield)
