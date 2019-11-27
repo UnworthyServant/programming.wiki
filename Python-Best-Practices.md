@@ -1,3 +1,6 @@
+* cvs to json: python -c "import csv,json;print json.dumps(list(csv.reader(open('csv_file.csv'))))"
+* one-line constructor:  self.__dict__.update({k: v for k, v in locals().items() if k != 'self'})
+* list flatten: .chain.from_iterable(l); itertools.chain(*l)
 * python -m cProfile my.py
 * python -m http.server
 * parallel sort: d=sorted(zip(l1,l2)); l1,l2=zip(*d). zip_longest(). dict(zip(l1,l2)). adict.update(zip(l1,l2)). Loop over multi iterables
