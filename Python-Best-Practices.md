@@ -1,3 +1,4 @@
+* for/else, not from break
 * cvs to json: python -c "import csv,json;print json.dumps(list(csv.reader(open('csv_file.csv'))))"
 * one-line constructor:  self.__dict__.update({k: v for k, v in locals().items() if k != 'self'})
 * list flatten: .chain.from_iterable(l); itertools.chain(*l)
