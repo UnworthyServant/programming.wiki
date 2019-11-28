@@ -104,4 +104,6 @@ git am *.patch
 * https://backlog.com/git-tutorial/
 * Tutorial: https://git-scm.com/docs/gittutorial
 * User manual: https://git-scm.com/docs/user-manual.html
+* git reset: https://dev.to/char_bone/how-and-when-to-use-git-reset-2om6
+
 
