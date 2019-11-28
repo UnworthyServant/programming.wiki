@@ -4,7 +4,22 @@
 ```
 git remote -v
 ```
+* patch
+```
+git log --pretty=oneline -3
 
+# create a patch against master
+git format-patch master --stdout > fix.patch
+
+# show the patch - not apply
+git apply --stat fix.patch
+
+# test the patch
+git apply --check fix.patch
+
+# apply
+git am --signoff < fix.patch
+```
 
 ### The Git object database
 * Every object in the Git history is stored under a 40-digit hex name, which is the SHA-1 hash of the object’s contents.
