@@ -7,10 +7,23 @@
 
 ## Clean Code
 ### Meaningful Names
+* use intention-revealing name
+* avoid disinformation
+* make meaningful distinction
+* use pronounceable names
+* use searchable names
+* avoid encoding
 * no member prefix
+* avoid mental mapping
 * class names - noun
 * method names - verb
-
+* don'T be cute
+* pick one word per concept
+* don'T pun
+* use solution domain names
+* use problem domain names
+* add meaningful context
+* don't add gratuitous context
 
 ## Terms
 * **Paradigm**: a style or approach to programming
