@@ -3,10 +3,14 @@
 * **DRY**: Don'T repeat yourself
 * code=detailed spec. Such a spec is code.
 * Leave the campground cleaner than you found it. Continuous improvement.
+* Easy to read/understand, clarity
 
 ## Clean Code
 ### Meaningful Names
 * no member prefix
+* class names - noun
+* method names - verb
+
 
 ## Terms
 * **Paradigm**: a style or approach to programming
