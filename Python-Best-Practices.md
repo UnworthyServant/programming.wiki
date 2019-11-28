@@ -1,6 +1,8 @@
 * typing: alias. The type T is consistent with type U if T is a subtype of U or either T or U is Any. 
-tp=TypeVar("tp",str,float).
-Optional[str]. Union[None,str].
+  * tp=TypeVar("tp",str,float).
+  * Optional[str]. Union[None,str].
+  * Class as type, string literal for self and forward reference.
+  * Callback[[int],int]
 * issubclass(bool,int)
 * python -m timeit 'import sys'
 * @contextmanager def open(n): f=open(n); yield f; f.close()
