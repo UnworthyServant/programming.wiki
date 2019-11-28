@@ -1,5 +1,6 @@
 # Mastering Python
 ## Topics
+* typing: https://realpython.com/python-type-checking
 * 10 Great Python Resources for Aspiring Data Scientists: https://www.kdnuggets.com/2019/09/10-great-python-resources-aspiring-data-scientists.html
 * Python tips: https://book.pythontips.com/en/latest/index.html
 * Test and code coverage: https://docs.pytest.org/en/latest/
