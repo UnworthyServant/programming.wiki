@@ -5,6 +5,7 @@
 
 ### Principles, Best Practiced
 * **DRY**: Don'T repeat yourself
+* code=detailed spec. Such a spec is code.
 
 ### Library vs Framework 
 * The key difference is "Inversion of Comtrol". When you call a method from a **library**, you are in control. But with a **framework**, the control is inverted: the framework calls you.
