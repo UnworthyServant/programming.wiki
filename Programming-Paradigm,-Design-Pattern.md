@@ -35,3 +35,5 @@
 * Both of them defined API, which is used for programmers to use. To put those together, we can think of a library as a certain function of an application, a framework as the skeleton of the application, and an API is connector to put those together. A typical development process normally starts with a framework, and fill out functions defined in libraries through API.
 * **Toolkit** is a collocation of libraries.
 
+## References
+* Style guide: http://google.github.io/styleguide/
