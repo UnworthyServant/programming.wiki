@@ -64,6 +64,7 @@ Gather together the things that change for the same reason. Separate those thing
 * **Paradigm**: a style or approach to programming
 * **Design Pattern**: tried and tested solution to common cases.
 * **Higher-order function**: takes a function as an argument, or return a function.
+* **Principles** are ways of thinking, **patterns** are common ways to solve problems. Coding patterns may be seen as missing programming language features.
 
 ## Library vs Framework 
 * The key difference is "Inversion of Comtrol". When you call a method from a **library**, you are in control. But with a **framework**, the control is inverted: the framework calls you.
