@@ -15,7 +15,11 @@ Gather together the things that change for the same reason. Separate those thing
 * No Global Variables -- Ever
 
 ### liskov substitution principle
+* Objects in a program should be replaceable with instances of their subtypes without altering the correctness of that program.
+* Design by Contract
+
 ### interface segregation principle
+
 ### dependency inversion
 
 
