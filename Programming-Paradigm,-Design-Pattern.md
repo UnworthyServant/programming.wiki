@@ -14,12 +14,13 @@ Gather together the things that change for the same reason. Separate those thing
 * Using a “Data Driven” Approach to Achieve Closure
 * No Global Variables -- Ever
 
-### liskov substitution principle
+### LSP: liskov substitution principle
 * Objects in a program should be replaceable with instances of their subtypes without altering the correctness of that program.
 * Design by Contract
 
-### interface segregation principle
+### ISP: interface segregation principle
 * Many client-specific interfaces are better than one general-purpose interface.
+* no client should be forced to depend on methods it does not use.
 
 ### dependency inversion
 
