@@ -4,7 +4,7 @@
 ### SRP: single responsibility principle
 A class should have only one reason to change. 
 This principle is about people (actor).
-Gather together the things that change for the same reason. Separate those things that change for different reasons.
+Gather together the things that change for the same reason. Separate those things that change for different reasons. (cohesion & coupling)
 
 ### OCP: open/close ptinciple
  "software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification"
@@ -19,6 +19,7 @@ Gather together the things that change for the same reason. Separate those thing
 * Design by Contract
 
 ### interface segregation principle
+* Many client-specific interfaces are better than one general-purpose interface.
 
 ### dependency inversion
 
