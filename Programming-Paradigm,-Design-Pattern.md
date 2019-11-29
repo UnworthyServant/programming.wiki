@@ -68,3 +68,4 @@ Gather together the things that change for the same reason. Separate those thing
 
 ## References
 * Style guide: http://google.github.io/styleguide/
+* http://manifesto.softwarecraftsmanship.org/
