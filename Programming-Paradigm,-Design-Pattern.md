@@ -6,6 +6,12 @@ A class should have only one reason to change.
 This principle is about people (actor).
 Gather together the things that change for the same reason. Separate those things that change for different reasons.
 
+### open/close ptinciple
+### liskov substitution principle
+### interface segregation principle
+### dependency inversion
+
+
 * code=detailed spec. Such a spec is code.
 * Leave the campground cleaner than you found it. Continuous improvement.
 * Easy to read/understand, clarity
