@@ -23,7 +23,8 @@ Gather together the things that change for the same reason. Separate those thing
 * no client should be forced to depend on methods it does not use.
 * Separation through Delegation
 
-### dependency inversion
+### DIP: dependency inversion principle
+* One should "depend upon abstractions, [not] concretions."
 
 
 * code=detailed spec. Such a spec is code.
