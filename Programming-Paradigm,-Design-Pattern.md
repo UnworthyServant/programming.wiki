@@ -1,6 +1,11 @@
 
-## Principles, Best Practiced
-* **DRY**: Don'T repeat yourself
+## Principles, Best Practiced 
+### **DRY**: Don'T repeat yourself
+### SRP: single responsibility principle
+A class should have only one reason to change. 
+This principle is about people (actor).
+Gather together the things that change for the same reason. Separate those things that change for different reasons.
+
 * code=detailed spec. Such a spec is code.
 * Leave the campground cleaner than you found it. Continuous improvement.
 * Easy to read/understand, clarity
@@ -24,6 +29,13 @@
 * use problem domain names
 * add meaningful context
 * don't add gratuitous context
+### Functions
+* small
+* indent level 1/2, no nested structure
+* do one thing. Sections within fuctions signal multi things.
+* one level of abstraction per function
+* the stepdown rule
+
 
 ## Terms
 * **Paradigm**: a style or approach to programming
