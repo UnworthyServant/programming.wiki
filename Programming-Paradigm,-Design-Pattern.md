@@ -8,7 +8,11 @@ Gather together the things that change for the same reason. Separate those thing
 
 ### OCP: open/close ptinciple
  "software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification"
-
+* Abstraction is the Key
+* Strategic Closure
+* Using Abstraction to Gain Explicit Closure
+* Using a “Data Driven” Approach to Achieve Closure
+* No Global Variables -- Ever
 
 ### liskov substitution principle
 ### interface segregation principle
