@@ -6,7 +6,10 @@ A class should have only one reason to change.
 This principle is about people (actor).
 Gather together the things that change for the same reason. Separate those things that change for different reasons.
 
-### open/close ptinciple
+### OCP: open/close ptinciple
+ "software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification"
+
+
 ### liskov substitution principle
 ### interface segregation principle
 ### dependency inversion
