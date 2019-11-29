@@ -21,6 +21,7 @@ Gather together the things that change for the same reason. Separate those thing
 ### ISP: interface segregation principle
 * Many client-specific interfaces are better than one general-purpose interface.
 * no client should be forced to depend on methods it does not use.
+* Separation through Delegation
 
 ### dependency inversion
 
