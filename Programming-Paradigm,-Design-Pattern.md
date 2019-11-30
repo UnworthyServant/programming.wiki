@@ -28,7 +28,8 @@ Gather together the things that change for the same reason. Separate those thing
 * High-level modules should not depend on low-level modules. Both should depend on abstractions (e.g. interfaces).
 * Abstractions should not depend on details. Details (concrete implementations) should depend on abstractions.
 
-
+### Proverb
+* The art of programming is, and has always been, the art of language design. Think of systems as stories to be told rather than programs to be written.
 * code=detailed spec. Such a spec is code.
 * Leave the campground cleaner than you found it. Continuous improvement.
 * Easy to read/understand, clarity
@@ -52,13 +53,20 @@ Gather together the things that change for the same reason. Separate those thing
 * use problem domain names
 * add meaningful context
 * don't add gratuitous context
+
 ### Functions
 * small
 * indent level 1/2, no nested structure
 * do one thing. Sections within fuctions signal multi things.
 * one level of abstraction per function
 * the stepdown rule
-
+* switch statement, SOLID
+* use descriptive names
+* fuction arguments, less. Argument object, list
+* have no side effects
+* avoid output argument
+* command query separation
+* prefer exceptions to returning error codes. Extract try/catch blocks. Error handling is one thing.
 
 ## Terms
 * **Paradigm**: a style or approach to programming
