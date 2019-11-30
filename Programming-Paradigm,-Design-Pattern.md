@@ -66,6 +66,19 @@ Gather together the things that change for the same reason. Separate those thing
 * **Higher-order function**: takes a function as an argument, or return a function.
 * **Principles** are ways of thinking, **patterns** are common ways to solve problems. Coding patterns may be seen as missing programming language features.
 
+## Dependency injection, IoC
+Dependency injection involves four roles:
+* the **service** object(s) to be used
+* the **client** object that is depending on the service(s) it uses
+* the **interfaces** that define how the client may use the services
+* the **injector**, which is responsible for constructing the services and injecting them into the client
+
+As an analogy,
+* **service** - an electric, gas, hybrid, or diesel car
+* **client** - a driver who uses the car the same way regardless of the engine
+* **interface** - automatic, ensures driver doesn't have to understand engine details like gears
+* **injector** - the parent who bought the kid the car and decided which kind
+
 ## Library vs Framework 
 * The key difference is "Inversion of Comtrol". When you call a method from a **library**, you are in control. But with a **framework**, the control is inverted: the framework calls you.
 * Both of them defined API, which is used for programmers to use. To put those together, we can think of a library as a certain function of an application, a framework as the skeleton of the application, and an API is connector to put those together. A typical development process normally starts with a framework, and fill out functions defined in libraries through API.
