@@ -34,3 +34,6 @@
 
 ### Comments
 Don't comment bad code-rewrite it
+
+### Formatting
+* Your style and discipline survives, even though your code doesn't.
