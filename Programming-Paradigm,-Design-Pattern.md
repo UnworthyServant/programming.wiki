@@ -68,6 +68,9 @@ Gather together the things that change for the same reason. Separate those thing
 * command query separation
 * prefer exceptions to returning error codes. Extract try/catch blocks. Error handling is one thing.
 
+### Comments
+Don't comment bad code-rewrite it
+
 ## Terms
 * **Paradigm**: a style or approach to programming
 * **Design Pattern**: tried and tested solution to common cases.
