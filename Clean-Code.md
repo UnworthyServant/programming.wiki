@@ -1,0 +1,36 @@
+## Clean Code
+### Meaningful Names
+* use intention-revealing name
+* avoid disinformation
+* make meaningful distinction
+* use pronounceable names
+* use searchable names
+* avoid encoding
+* no member prefix
+* avoid mental mapping
+* class names - noun
+* method names - verb
+* don'T be cute
+* pick one word per concept
+* don'T pun
+* use solution domain names
+* use problem domain names
+* add meaningful context
+* don't add gratuitous context
+
+### Functions
+* small
+* indent level 1/2, no nested structure
+* do one thing. Sections within fuctions signal multi things.
+* one level of abstraction per function
+* the stepdown rule
+* switch statement, SOLID
+* use descriptive names
+* fuction arguments, less. Argument object, list
+* have no side effects
+* avoid output argument
+* command query separation
+* prefer exceptions to returning error codes. Extract try/catch blocks. Error handling is one thing.
+
+### Comments
+Don't comment bad code-rewrite it
