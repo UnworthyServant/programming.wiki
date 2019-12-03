@@ -37,3 +37,13 @@ Don't comment bad code-rewrite it
 
 ### Formatting
 * Your style and discipline survives, even though your code doesn't.
+
+### Object and Data Structure
+Objects expose behavior and hide data. Data structures expose data and have no significant behavior.
+* Data abstraction. Hiding implemention is about abstraction.
+* Data/object anti-symmetry
+* principle of least knowledge. Train wrecks.
+* ~~hybrid~~ - protection from functions or types. Feature Envy.
+* Hiding structure- intent
+* Data transfer objects. Active record.
+
