@@ -47,3 +47,7 @@ Objects expose behavior and hide data. Data structures expose data and have no s
 * Hiding structure- intent
 * Data transfer objects. Active record.
 
+### Error handling
+* special case pattern. Dont return null. Dont pass null
+
+
