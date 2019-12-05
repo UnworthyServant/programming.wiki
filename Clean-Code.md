@@ -54,6 +54,10 @@ Objects expose behavior and hide data. Data structures expose data and have no s
 Code at the boundaries needs clear separation and tests that define expectations.
 
 ### Unit test
+* Test code is just as important as production code.
 * Test enable the -ilities. Remove fear of changes.
 * Build Operate Check
 * Given when then
+* Single concept per test
+* FIRST: Fast, Independent, Repeatable, Self-validating, Timely
+
