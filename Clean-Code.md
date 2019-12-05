@@ -53,4 +53,7 @@ Objects expose behavior and hide data. Data structures expose data and have no s
 ### Boundaries
 Code at the boundaries needs clear separation and tests that define expectations.
 
-
+### Unit test
+* Test enable the -ilities. Remove fear of changes.
+* Build Operate Check
+* Given when then
