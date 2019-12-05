@@ -61,3 +61,10 @@ Code at the boundaries needs clear separation and tests that define expectations
 * Single concept per test
 * FIRST: Fast, Independent, Repeatable, Self-validating, Timely
 
+### Classes
+* Organization, encapsulation
+* Should be small. The name of a class should describe what responsibilities it fulfills.
+* Maintaining cohesion results in many small classes.
+* Organizing for change
+* Isolating from change
+
