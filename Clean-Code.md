@@ -68,3 +68,15 @@ Code at the boundaries needs clear separation and tests that define expectations
 * Organizing for change
 * Isolating from change
 
+### Systems
+* Separation of concerns
+* separate constructing a system from using it. Separation of main
+* factories
+* DI: Dependence injection. IoC
+* Scaling up
+* cross-cutting concerns. AOP
+* test drive the system arch. 
+* optimize decision making
+* use standards wisely, when they add demonstrable value.
+* DSL: domain-specific language. Code idioms
+
