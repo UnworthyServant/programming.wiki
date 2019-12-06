@@ -30,6 +30,7 @@ Gather together the things that change for the same reason. Separate those thing
 
 ### Testable
 ### SoC: Separation of Concerns
+Modular, layer
 
 ### Proverb
 * The art of programming is, and has always been, the art of language design. Think of systems as stories to be told rather than programs to be written.
