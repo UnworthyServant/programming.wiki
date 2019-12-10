@@ -8,3 +8,6 @@
 
 ### AngularJs
 * init: `<div ng-app="" ng-init="person={firstName:'John',lastName:'Doe'}">`
+
+### Javascript
+* 9 powerful hacks: https://dev.to/razgandeanu/9-extremely-powerful-javascript-hacks-4g3p
