@@ -80,3 +80,11 @@ Code at the boundaries needs clear separation and tests that define expectations
 * use standards wisely, when they add demonstrable value.
 * DSL: domain-specific language. Code idioms
 
+### Getting clean via emergent design
+4 rules of simple design
+* Runs all the tests. A system that is comprehensively tested and passes all of its tests all of the time is a testable system.
+* Refactoring
+* No duplication
+* Expressive. The intent
+* Minimal classes and methods. Count
+
