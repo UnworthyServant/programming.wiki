@@ -92,3 +92,5 @@ Code at the boundaries needs clear separation and tests that define expectations
 Object are abstractions of processing. Threads are abstractions of schedule.
 * Concurrency is a decoupling strategy. What and when.
 * Myths and misconception
+* Concurrency defense principled
+  * srp, keep the concurrency-related code separate from other code.
