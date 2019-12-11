@@ -94,3 +94,14 @@ Object are abstractions of processing. Threads are abstractions of schedule.
 * Myths and misconception
 * Concurrency defense principled
   * srp, keep the concurrency-related code separate from other code.
+  * corollary: limit the scope of data. Take data encapsulation to heart; severely limit the access of any data that maybe shared.
+  * corollary: use copies of data. 
+  * corollary: threads should be as independent as possible. Attempt to partition data into independent subsets than can be operated on by independent threads, possibly in different processors.
+* Execution models. Producer-consumer, readers-writers, dining philosophers
+* Writing correct shutdown code is hard.
+* Make threaded code pluggable
+* Make threaded code tunable
+* Run with more threads than processors
+* Instrument code to try and force failures. Use jiggling strategy to ferret out errors.
+
+
