@@ -88,3 +88,7 @@ Code at the boundaries needs clear separation and tests that define expectations
 * Expressive. The intent
 * Minimal classes and methods. Count
 
+### Concurrency
+Object are abstractions of processing. Threads are abstractions of schedule.
+* Concurrency is a decoupling strategy. What and when.
+* Myths and misconception
