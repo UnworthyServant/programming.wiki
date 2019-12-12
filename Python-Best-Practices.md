@@ -1,3 +1,4 @@
+* dict dispatcher - func, oper
 * typing: alias. The type T is consistent with type U if T is a subtype of U or either T or U is Any. 
   * tp=TypeVar("tp",str,float).
   * Optional[str]. Union[None,str].
