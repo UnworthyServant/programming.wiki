@@ -11,3 +11,6 @@
 
 ### Javascript
 * 9 powerful hacks: https://dev.to/razgandeanu/9-extremely-powerful-javascript-hacks-4g3p
+
+### References
+* Graphic to UX Designer: https://uxdesign.cc/from-graphic-designer-to-ux-ui-designer-8-tips-8c5b99033aa4
