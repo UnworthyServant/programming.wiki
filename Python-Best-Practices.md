@@ -3,7 +3,7 @@
   * Optional[str]. Union[None,str].
   * Class as type, string literal for self and forward reference.
   * Callback[[int],int]
-  * # type: ignore, mypy.ini
+  * #type: ignore, mypy.ini
   * stub, MYPYPATH, typeshed
 * issubclass(bool,int)
 * python -m timeit 'import sys'
