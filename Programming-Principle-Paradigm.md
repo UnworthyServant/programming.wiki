@@ -1,6 +1,7 @@
-
-## Principles, Best Practiced 
+## Principles, Best Practices 
 ### DRY: Don'T repeat yourself
+### Testable
+
 ### SRP: single responsibility principle
 A class should have only one reason to change. 
 This principle is about people (actor).
@@ -28,9 +29,14 @@ Gather together the things that change for the same reason. Separate those thing
 * High-level modules should not depend on low-level modules. Both should depend on abstractions (e.g. interfaces).
 * Abstractions should not depend on details. Details (concrete implementations) should depend on abstractions.
 
-### Testable
 ### SoC: Separation of Concerns
 Modular, layer
+
+### Principle of least knowledge
+* Writing shy code
+* Each unit should have only limited knowledge about other units: only units "closely" related to the current unit.
+* Each unit should only talk to its friends; don't talk to strangers.
+* Only talk to your immediate friends.
 
 ### Proverb
 * The art of programming is, and has always been, the art of language design. Think of systems as stories to be told rather than programs to be written.
