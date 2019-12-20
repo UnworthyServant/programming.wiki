@@ -107,5 +107,43 @@ Object are abstractions of processing. Threads are abstractions of schedule.
 ### Smells and Heuristics
 #### Comments
 * C1: Inappropriate Information
+* C2: Obsolete Comment
+* C3: Redundant Comment
+* C4: Poorly Written Comment
+* C5: Commented-out Code
+#### Environment
+* E1: Build requires more than 1 step
+* E2: Tests require more than 1 step
+#### Functions
+* F1: Too many arguments
+* F2: Output arguments
+* F3: Flag arguments
+* F4: Dead function
+#### General
+* G1: Multiple languages in 1 source file
+* G2: Obvious behavior is unimplemented. The principle of Least surprise
+* G3: Incorrect behavior at the boundaries
+* G4: Overridden safeties
+* G5: Duplication
+* G6: Code at wrong level of abstraction
+* G7: Base classes depending on their derivative
+* G8: Too much information
+* G9: Dead code
+* G10: Vertical separation
+* G11: Inconsistency
+* G12: Clutter
+* G13: Artificial coupling
+* G14: Feature envy
+* G15: Selector arguments
+* G16: Obscured intent
+* G17: Misplaced responsibility
+* G18: Inappropriate static
+* G19: Use explanatory variables
+* G20: Fuction names should say what they do
+* G21: Understand the algorithm
+* G22: Make logical dependencies physical
+* G23: Prefer polymorphism to if/else or switch/case
+
+
 
 
