@@ -104,4 +104,8 @@ Object are abstractions of processing. Threads are abstractions of schedule.
 * Run with more threads than processors
 * Instrument code to try and force failures. Use jiggling strategy to ferret out errors.
 
+### Smells and Heuristics
+#### Comments
+* C1: Inappropriate Information
+
 
