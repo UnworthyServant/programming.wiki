@@ -156,7 +156,24 @@ Object are abstractions of processing. Threads are abstractions of schedule.
 * G34: Functions should descend only one level of abstraction
 * G35: Keep configurable data at high levels
 * G36: Avoid transitive navigation. Writing shy code
-
+#### Names
+* N1: Choose descriptive names
+* N2: Choose names at the appropriate level of abstraction
+* N3: Use standard nomenclature where possible
+* N4: Unambiguous names
+* N5: Use long names for long scope
+* N6: Avoid encodings
+* N7: Name should describe side-effects
+#### Tests
+* T1: Insufficient tests
+* T2: Use a coverage tool
+* T3: Don'T skip trivial tests
+* T4: An ignored test is a question about an ambiguity
+* T5: Test boundary conditions
+* T6: Exhaustively test near bugs
+* T7: Patterns of failure are revealing
+* T8: Test coverage patterns can be revealing
+* T9: Test should be fast
 
 
 
