@@ -143,6 +143,19 @@ Object are abstractions of processing. Threads are abstractions of schedule.
 * G21: Understand the algorithm
 * G22: Make logical dependencies physical
 * G23: Prefer polymorphism to if/else or switch/case
+* G24: Follow standard convention
+* G25: Replace magic numbers with named constants
+* G26: Be precise
+* G27: Structure over convention
+* G28: Encapsulate conditionals
+* G29: Avoid negative conditionals
+* G30: Functions should do one thing
+* G31: Hidden temporal coupling
+* G32: Don'T be arbitrary
+* G33: Encapsulate boundary conditions
+* G34: Functions should descend only one level of abstraction
+* G35: Keep configurable data at high levels
+* G36: Avoid transitive navigation. Writing shy code
 
 
 
