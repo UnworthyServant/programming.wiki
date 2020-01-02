@@ -9,6 +9,12 @@
 * preattentive attributes, iconic memory
 * plot: what context is essential? Twists: what is interesting about the data and what it shows? Ending: what do you want your audience to do?
 
+### Data story teller
+* connect with people's experience
+* focus on one idea
+* keep it simple
+* explore the things you know best
+* make an impact
 
 ### CSS
 * Position explained, fix table header: https://www.pixelstech.net/article/1574470895-CSS-position-explained
