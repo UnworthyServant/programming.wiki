@@ -7,6 +7,7 @@
 * focus attention
 * tell a story
 * preattentive attributes, iconic memory
+* plot: what context is essential? Twists: what is interesting about the data and what it shows? Ending: what do you want your audience to do?
 
 
 ### CSS
