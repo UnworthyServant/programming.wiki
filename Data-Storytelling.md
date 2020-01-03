@@ -1,9 +1,9 @@
-### Overview
+## Overview
 * the qwest, the problem -> the protagonist's gameplan, the solution -> the toolkit, the raw data.
 * UI design pattern
 * Twelve basic principles of animation: https://en.m.wikipedia.org/wiki/Twelve_basic_principles_of_animation
 
-### Storytelling with data
+## Storytelling with data
 * focus attention
 * tell a story
 * preattentive attributes, iconic memory
