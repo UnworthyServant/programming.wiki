@@ -9,6 +9,12 @@
 * preattentive attributes, iconic memory
 * plot: what context is essential? Twists: what is interesting about the data and what it shows? Ending: what do you want your audience to do?
 
+### the importance of context
+* exploratory vs. explanatory analysis
+* who, what, how
+* what: action, mechanism, tone
+
+
 ### Data story teller
 * connect with people's experience
 * focus on one idea
