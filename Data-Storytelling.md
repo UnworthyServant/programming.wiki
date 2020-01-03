@@ -10,6 +10,7 @@
 * plot: what context is essential? Twists: what is interesting about the data and what it shows? Ending: what do you want your audience to do?
 
 ### the importance of context
+Rather, before you begin down the path of creating a data visualization or communication, attention and time should be paid to understanding the *context* for the need to communicate.
 * exploratory vs. explanatory analysis
 * who, what, how
 * what: action, mechanism, tone
