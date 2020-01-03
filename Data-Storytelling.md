@@ -13,6 +13,8 @@
 * exploratory vs. explanatory analysis
 * who, what, how
 * what: action, mechanism, tone
+* 3 minutes story
+* big idea: 1. It must articulate your unique point of view; 2. It must convey what's at stake; and 3. It must be a comple statement.
 
 
 ### Data story teller
