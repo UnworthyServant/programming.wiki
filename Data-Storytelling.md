@@ -23,8 +23,9 @@ Rather, before you begin down the path of creating a data visualization or commu
 * Heatmap. Color saturation to provide visual cues. Legend: low-high subtitle.
 * Scatterplot, points. Relationship between 2 things
 * Lines. Continuous data
-* Line graph. Series of data
-
+* Line graph. Series of data. Show range
+* Slopegraph. Two time periods or points of comparison and want to show relative increases and decreases or differences across various categories between the two data points. Emphasize a single series. http://storytellingwithdata.com/slopegraph-template
+* Bars. Categorical data
 
 
 ### Data story teller
