@@ -17,6 +17,15 @@ Rather, before you begin down the path of creating a data visualization or commu
 * 3 minutes story
 * big idea: 1. It must articulate your unique point of view; 2. It must convey what's at stake; and 3. It must be a comple statement.
 
+### choosing an effective visual
+* Simple text. A numer or 2
+* Tables. The data should be what stands out, not the borders.
+* Heatmap. Color saturation to provide visual cues. Legend: low-high subtitle.
+* Scatterplot, points. Relationship between 2 things
+* Lines. Continuous data
+* Line graph. Series of data
+
+
 
 ### Data story teller
 * connect with people's experience
