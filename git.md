@@ -4,6 +4,22 @@
 ```
 git remote -v
 ```
+
+### Typical workflow
+```
+git branch b1
+git rebase master
+
+git checkout master
+git merge b1
+
+git stash
+git stash pop
+git stash list
+git stash show -p
+git stash drop stash@{1}
+```
+
 * patch
 ```
 git log --pretty=oneline -3
