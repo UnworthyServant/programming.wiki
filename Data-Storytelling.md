@@ -29,6 +29,8 @@ Rather, before you begin down the path of creating a data visualization or commu
 * horizontal bar chart. Stacked h-bar: portions of a whole on a scale from negative to positive.
 * Avoid: pie, donut, 3D, secondary y-axes
 
+### Clutter is your enemy
+* Cognitive load. Data-ink, signal-to-noise ratio
 
 
 
