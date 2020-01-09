@@ -27,6 +27,7 @@ Rather, before you begin down the path of creating a data visualization or commu
 * Slopegraph. Two time periods or points of comparison and want to show relative increases and decreases or differences across various categories between the two data points. Emphasize a single series. http://storytellingwithdata.com/slopegraph-template
 * Bars. Categorical data. Zero baseline. Data label inside. waterfall charts.
 * horizontal bar chart. Stacked h-bar: portions of a whole on a scale from negative to positive.
+* Avoid: pie, donut, 3D, secondary y-axes
 
 
 
