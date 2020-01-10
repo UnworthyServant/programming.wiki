@@ -31,8 +31,16 @@ Rather, before you begin down the path of creating a data visualization or commu
 
 ### Clutter is your enemy
 * Cognitive load. Data-ink, signal-to-noise ratio
-
-
+* Gestalt principles of visual perception. 
+Tend to think as related or belonging to part of a group.
+  * Proximity. Physically close together.
+  * Similarity. Similar color, shape or orientation.
+  * Enclosure. Physically enclosed together.
+  * Closure. Perceive a set of individual elements as a single recognizable shape when they can - when parts of a whole are missing, our eyes fill in the gap.
+  * Continuity. Our eyes seek the smoothest path and naturally create continuity in what we see even where it may not explicitly exist.
+  * Connection. Stronger than similarity. Less than enclosure, but depends.
+* Lack of visual order
+* Alignment. Top left to z shape. Avoid Diagonal components.
 
 ### Data story teller
 * connect with people's experience
