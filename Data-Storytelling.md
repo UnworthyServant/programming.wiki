@@ -41,6 +41,17 @@ Tend to think as related or belonging to part of a group.
   * Connection. Stronger than similarity. Less than enclosure, but depends.
 * Lack of visual order
 * Alignment. Top left to z shape. Avoid Diagonal components.
+* White space. As pause in public speaking. 
+* Non-strategic use of contrast
+* Some elements should always be retained with numbers, including dollar signs, percent signs, and commas in large numbers.
+* Decluttering
+  * remove chart border
+  * remove gridlines
+  * remove data markers
+  * clean up axis labels
+  * label data directly
+  * leverage consistent color
+
 
 ### Data story teller
 * connect with people's experience
