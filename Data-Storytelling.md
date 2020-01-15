@@ -54,8 +54,19 @@ Tend to think as related or belonging to part of a group.
   * leverage consistent color
 
 ### Focus your audience's attention
+* Test: where are your eyes drawn?
+* Memory. 
+  * Iconic memory.
+  * Short-term memory: poeple can keep about 4 chunks of visual info. 
+  * long-term memory. For pattern recognition and general cognitive processing. Aggregate of visual and verbal memory.
+* Preattentive attributes signal where to look. 
+  * Enable our audience to see what we want them to see before they even know they are seeing it.
+  * orientation, Shape, line length, line width, size, curvatue, added marks, enclosure, hue, intensity, spatial position, motion. 
+  * We used sparingly preattentive attributes can be extremely useful for doing 2 things: 1) drawing your audience's attention quickly to where you want them to look, and 2) Creating a visual hierarchy of information. 
+* Preattentive attributes in text. Bold, color, italics, size, separate spatially, outline, underline
+* Preattentive attributes in graphs.
 * start by pushing everything to the backgroud
-* Color. Use sparsingly, strategically, consistently. Blue. 
+* Color. Use sparsingly, strategically, consistently. Blue. Colorblind: blue positive, orange neg. Tone that color conveys, connotation.
 
 ## Data story teller
 * connect with people's experience
@@ -73,5 +84,6 @@ Tend to think as related or belonging to part of a group.
 ### Javascript
 * 9 powerful hacks: https://dev.to/razgandeanu/9-extremely-powerful-javascript-hacks-4g3p
 
-### References
+## References
+* Color in culture: https://informationisbeautiful.net/visualizations/colours-in-cultures/
 * Graphic to UX Designer: https://uxdesign.cc/from-graphic-designer-to-ux-ui-designer-8-tips-8c5b99033aa4
