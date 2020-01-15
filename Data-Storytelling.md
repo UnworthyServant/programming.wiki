@@ -53,8 +53,11 @@ Tend to think as related or belonging to part of a group.
   * label data directly
   * leverage consistent color
 
+### Focus your audience's attention
+* start by pushing everything to the backgroud
+* Color. Use sparsingly, strategically, consistently. Blue. 
 
-### Data story teller
+## Data story teller
 * connect with people's experience
 * focus on one idea
 * keep it simple
