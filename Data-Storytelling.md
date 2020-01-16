@@ -70,9 +70,40 @@ Tend to think as related or belonging to part of a group.
 
 ### Think like a designer
 #### Affordance
-  * Highlight the important stuff.
-  * Eliminate distractions. The decision of what to cut or de-emphasize can be even more important than what to include or highlight.
+* Highlight the important stuff. 
+  * At most 10% of visual design be highlighted.
+  * Universal principles of design.
 
+* Eliminate distractions. 
+The decision of what to cut or de-emphasize can be even more important than what to include or highlight.
+  * Not all data are equally important.
+  * When detail isn't needed, summarize.
+  * Ask yourself: would eliminating this change anything?
+  * Push necessary, but non-message-impacting items to the backgroud.
+
+* Create a clear visual hierarchy of information
+  * The power of super-categories
+
+#### Accessibility
+* Don't overcomplicate
+  * Make it legible
+  * Keep it clean
+  * Use straightforward language
+  * Remove unnecessary complexity
+* Text is your friends
+  * Use it to label, introduce, explain, reinforce, highlight, recommend and tell a story
+  * Action titles on slides
+
+#### Aesthetics
+* Be smart with color
+* Pay attention to alignment
+* Leverage white space
+
+#### Acceptance
+* Articulate the benefits of the new or different approach.
+* Show the side-by-side
+* Provide multiple options and seek input
+* Get a vocal member of your audience on board
 
 ## Data story teller
 * connect with people's experience
