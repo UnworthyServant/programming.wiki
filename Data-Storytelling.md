@@ -68,6 +68,12 @@ Tend to think as related or belonging to part of a group.
 * start by pushing everything to the backgroud
 * Color. Use sparsingly, strategically, consistently. Blue. Colorblind: blue positive, orange neg. Tone that color conveys, connotation.
 
+### Think like a designer
+#### Affordance
+  * Highlight the important stuff.
+  * Eliminate distractions. The decision of what to cut or de-emphasize can be even more important than what to include or highlight.
+
+
 ## Data story teller
 * connect with people's experience
 * focus on one idea
