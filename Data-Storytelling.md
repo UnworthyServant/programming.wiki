@@ -105,6 +105,14 @@ The decision of what to cut or de-emphasize can be even more important than what
 * Provide multiple options and seek input
 * Get a vocal member of your audience on board
 
+### Dissecting model visuals
+* Line graph
+* Annotated line graph with forecast
+* 100% Stacked bars
+* Leveraging positive and negative stacked bars
+* Horizontal stacked bars
+
+
 ## Data story teller
 * connect with people's experience
 * focus on one idea
