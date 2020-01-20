@@ -112,6 +112,34 @@ The decision of what to cut or de-emphasize can be even more important than what
 * Leveraging positive and negative stacked bars
 * Horizontal stacked bars
 
+### Lessons in storytelling
+* The three-act structure. The conflict and tension are an integral part of story.
+* Beginning (plot), middle (twists), and end (call to action)
+* Stories unite an idea with an emotion, arouse the audience's attention and energy.
+* A story expresses how and why life changes.
+#### Storytelling and the written word
+* How to write with style. Kurt Vonnegut
+* Find a subject you care about.
+* Do not ramble, though.
+* Keep it simple.
+* The guts to cut.
+* Sound like myself.
+* Say what you meant to say.
+* Pity the reader.
+#### Constructing the story
+Story is what ties together information, giving our presentation or communication, a framework for our audience to follow.
+* The beginning. Tension: The conflict between what is and what could be.
+* The middle. Write headlines first.
+* The end. Call to action
+#### The narrative structure
+* Narrative flow: The order of your story.
+* The speaking and writing narrative.
+* The power of repetition. Intro, content, conclusion
+#### Tactics to help ensure that your story is clear.
+* Horizontal logic. Read just the slide title of each slide throughout your deck and, together, These snippets tell the overarching story you want to communicate. Action title
+* Vertical logic. All information on a given slide is self reinforcing.
+* Reverse storyboarding.
+* A fresh perspective.
 
 ## Data story teller
 * connect with people's experience
