@@ -2,12 +2,16 @@
 * exploratory vs. explanatory analysis
 * the qwest, the problem -> the protagonist's gameplan, the solution -> the toolkit, the raw data.
 * UI design pattern
-* Twelve basic principles of animation: https://en.m.wikipedia.org/wiki/Twelve_basic_principles_of_animation
+* preattentive attributes, iconic memory
 
 ## Storytelling with data
-* focus attention
-* tell a story
-* preattentive attributes, iconic memory
+* Understand the context
+* Choose an appropriate visual display
+* Eliminate clutter
+* Focus attention where you want it
+* Think like a designer
+* Tell a story
+
 * plot: what context is essential? Twists: what is interesting about the data and what it shows? Ending: what do you want your audience to do?
 
 ### the importance of context
@@ -170,3 +174,5 @@ Story is what ties together information, giving our presentation or communicatio
 ## References
 * Color in culture: https://informationisbeautiful.net/visualizations/colours-in-cultures/
 * Graphic to UX Designer: https://uxdesign.cc/from-graphic-designer-to-ux-ui-designer-8-tips-8c5b99033aa4
+* Twelve basic principles of animation: https://en.m.wikipedia.org/wiki/Twelve_basic_principles_of_animation
+
