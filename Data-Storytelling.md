@@ -141,6 +141,16 @@ Story is what ties together information, giving our presentation or communicatio
 * Reverse storyboarding.
 * A fresh perspective.
 
+### Pulling it all together
+
+### Case studies
+* Color considerations with a dark background
+* Leveraging animation in the visuals you present
+* Establishing logic in order
+* Strategies for avoiding the spaghetti graph
+* Alternatives to pie charts
+
+
 ## Data story teller
 * connect with people's experience
 * focus on one idea
