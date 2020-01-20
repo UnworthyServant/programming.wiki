@@ -1,7 +1,10 @@
-## Principles, Best Practices 
-### DRY: Don'T repeat yourself
-### Testable
+## Top motto
+* DRY: Don't repeat yourself
+* Testable
+* MVP
+* Business outcome
 
+## Principles
 ### SRP: single responsibility principle
 A class should have only one reason to change. 
 This principle is about people (actor).
