@@ -4,7 +4,32 @@
 * Field of study that gives computers the ability to learn without be explicitly programmed.
 * A computer program is said to learn from experience E with respect to some task T and some performance measure P, if its performance on T, as measured by P, improves with experience E.
 
+### Machine learning is great for
+* Problems for which existing solutions require a lot of fine-tuning or long list of rules.
+* Complex problems for which using a traditional approach yields no good solution.
+* Fluctuating environments.
+* Getting insights about complex problems and large amounts of data.
 
-### References
+### Examples of applications
+* Analyzing images of products on a production line to automatically classify them.
+* Detecting tumors in brain scans.
+* Automatically classify news articles.
+* Automatically flagging offensive comments on discussion forums.
+* Summarizing long documents automatically.
+* Creating a chatbot or a personal assistant.
+* Forecasting your company's revenue next year based on many performance matrics.
+* Making your app react to voice commands.
+* Detecting credit card fraud.
+* Segmenting clients based on their purchases so that you can design a different marketing strategy for each segment.
+* Representing a complex high-dimensional dataset in a clear and insightful diagram.
+* Building an intelligent bot for a game.
+
+### Type of machine learning systems
+* Supervised/Unsupervised learning
+* Semisupervised learning. Photo
+
+
+
+## References
 * Artificial Intelligence: Foundations of Computational Agents, with Python resources. https://artint.info/index.html
 * Deep Learning: http://www.deeplearningbook.org/
