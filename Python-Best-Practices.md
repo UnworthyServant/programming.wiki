@@ -41,7 +41,7 @@ c1=c('Joe',23);c1.name`
 * multi assignment: x,*y,z=2,4,8,9
 * import this, Zen
 * chained assignment, comparison
-* Start debug when exception: import pdb; pdb.set_trace()
+* Start debug when exception: import traceback; traceback.print_exc(); import pdb; pdb.set_trace(); pdb.post_mortem()
 * *args and **kwargs
 * Generator
   * Iterable: `__iter__, __getitem__`
