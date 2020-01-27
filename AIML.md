@@ -27,7 +27,25 @@
 ### Type of machine learning systems
 * Supervised/Unsupervised learning
 * Semisupervised learning. Photo
+* Reinforcement learning. Agent, rewards/penalties, best strategy/policy.
+* Batch and online learning. Out-of-core learning. Incremental learning. Learning rate.
+* Instant-based versus model-based learning. Generalize.
 
+### Main challenges of machine learning
+* Insufficient quantity of training data. The ureasonable effectiveness of data.
+* Nonrepresentative training data. Sampling noise, sampling bias.
+* Poor-quality data
+* Irrelevant features. Feature engineering: feature selection, feature extraction, create new features by gathering new data.
+* Overfitting the training data. 
+ * Regularization: Constraining a model to make it simpler and reduce the risk of overfitting. 
+  * Solutions: simplify the model by selecting one with fewer parameters; gather more training data; Reduce the noise in the training data.
+  * Hyperparameter: The amount of regulazition to apply during learning.
+* Underfitting the training data.
+
+### Testing and validating
+* Generalization error: error rate on new cases. Out-of-sample error.
+* Hyperparameter tuning and model selection. Holdout validation, validation set, dev set, cross-validation
+* Data mismatch. Train-dev set
 
 
 ## References
