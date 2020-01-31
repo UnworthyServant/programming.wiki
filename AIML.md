@@ -1,5 +1,7 @@
 ## 12 Factors
 * Data qualiy
+* Automation
+
 
 ## Fundamentals of machine learning
 ### What is machine learning?
