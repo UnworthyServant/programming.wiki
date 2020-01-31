@@ -1,8 +1,8 @@
-# Mastering Python
 ## Paradigm
 * Typing over comment
 
 ## Topics
+* f-string: https://realpython.com/python-f-strings/
 * Selenium WebDriver
 * concurrency in python, ThreadPool
 * typing: https://realpython.com/python-type-checking
