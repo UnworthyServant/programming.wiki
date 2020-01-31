@@ -1,6 +1,10 @@
-## 12 Factors
+## 12 Key Factors
 * Data qualiy
 * Automation
+* Monitor, keep up-to-date
+* Algorithm
+* Infra, cloud
+
 
 
 ## Fundamentals of machine learning
