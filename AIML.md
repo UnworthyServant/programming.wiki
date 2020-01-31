@@ -1,3 +1,6 @@
+## 12 Factors
+* Data qualiy
+
 ## Fundamentals of machine learning
 ### What is machine learning?
 * The science (and art) of programming computers so that they can learn from data.
