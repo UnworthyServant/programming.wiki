@@ -8,7 +8,7 @@
 * Word cloud
 * Product box
 
-### Investment horizon
+### Investment horizon, zone to win
 * core business. Sustaining innovation. Performance zone, productivity zone. Optimization.
 * Scale. Disruptive innovation. Transformation zone, incubation zone. Innovation
 * Revenue performance, enabling investments
