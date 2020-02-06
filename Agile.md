@@ -8,6 +8,11 @@
 * Word cloud
 * Product box
 
+### Investment horizon
+* core business. Sustaining innovation. Performance zone, productivity zone. Optimization.
+* Scale. Disruptive innovation. Transformation zone, incubation zone. Innovation
+* Revenue performance, enabling investments
+
 
 ## Ref
 * Scaled agile framework: https://www.scaledagile.com/enterprise-solutions/what-is-safe/
