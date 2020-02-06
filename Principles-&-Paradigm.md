@@ -3,6 +3,7 @@
 * Testable
 * MVP
 * Business outcome
+* User story & backlog, acceptance
 
 ## Principles
 ### SRP: single responsibility principle
