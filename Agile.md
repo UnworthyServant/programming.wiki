@@ -8,6 +8,14 @@
 * Word cloud
 * Product box
 
+### Story
+* Understanding, small enough to be finished in one sprint
+* as, want, so that. Who, what, why
+* Acceptance cretia BBD: Given, when, then
+* Risk value
+* must, should, can, wait
+
+
 ### Investment horizon, zone to win
 * core business. Sustaining innovation. Performance zone, productivity zone. Optimization.
 * Scale. Disruptive innovation. Transformation zone, incubation zone. Innovation
