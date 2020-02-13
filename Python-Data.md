@@ -11,3 +11,6 @@
 ## Jupyter
 * complete: tab, shift tab, ?prefix
 
+### Nbextensions
+* ExecuteTime: Display when each cell has been executed and how long it took.
+* 
