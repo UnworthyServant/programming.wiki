@@ -2,6 +2,7 @@
 * Typing over comment
 
 ## Topics
+* API: https://realpython.com/tutorials/api/
 * f-string: https://realpython.com/python-f-strings/
 * Web scraping. Static: requests, beautifulsoup. Dynamic: selenium WebDriver
 * concurrency in python, ThreadPool
