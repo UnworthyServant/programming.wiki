@@ -1,1 +1,2 @@
-Welcome to the programming wiki!
+### Power of Words
+* cross sectional analysis
