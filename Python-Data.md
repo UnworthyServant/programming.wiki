@@ -8,8 +8,13 @@
 * np.where
 * np.to_datetime(); np.to_numeric()
 
+### Options
+* pd.options.display.max_rows; pd.set_option('display.max_rows')
+
 ## Jupyter
 * complete: tab, shift tab, ?prefix
+* from IPython.core.interactiveshell import InteractiveShell
+InteractiveShell.ast_node_interactivity = "all"
 
 ### Nbextensions
 * ExecuteTime: Display when each cell has been executed and how long it took.
