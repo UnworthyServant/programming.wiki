@@ -13,8 +13,10 @@
 
 ## Jupyter
 * complete: tab, shift tab, ?prefix
-* from IPython.core.interactiveshell import InteractiveShell
+* show all output: from IPython.core.interactiveshell import InteractiveShell
 InteractiveShell.ast_node_interactivity = "all"
+* from IPython.display import display, HTML
+display(HTML(df.to_html()))
 
 ### Nbextensions
 * ExecuteTime: Display when each cell has been executed and how long it took.
