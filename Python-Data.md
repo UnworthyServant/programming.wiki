@@ -20,4 +20,5 @@ display(HTML(df.to_html()))
 
 ### Nbextensions
 * ExecuteTime: Display when each cell has been executed and how long it took.
+* Table of contents.
 * 
