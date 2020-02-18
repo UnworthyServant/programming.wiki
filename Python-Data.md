@@ -17,6 +17,7 @@
 InteractiveShell.ast_node_interactivity = "all"
 * from IPython.display import display, HTML
 display(HTML(df.to_html()))
+* magics: %env
 
 ### Nbextensions
 * ExecuteTime: Display when each cell has been executed and how long it took.
