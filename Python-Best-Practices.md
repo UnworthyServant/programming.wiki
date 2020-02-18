@@ -50,6 +50,8 @@ c1=c('Joe',23);c1.name`
 * Map, Filter, Reduce
 * Set: `duplicates = set([x for x in some_list if some_list.count(x) > 1]`
 
+## Deep
+* Python interpreter: sys.executable.
 
 
 
