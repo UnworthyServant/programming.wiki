@@ -4,7 +4,7 @@
 * Select a performance measure. RMSE, MAE
 ### Get the data
 * quick check. `df["col"].value_counts()`; `df.hist(bins=50, figsize=(20,15)); plt.show()`
-* create test set. Data snooping bias. pd.cut. StratifiedShuffleSplit
+* create test set. Data snooping bias. pd.cut. StratifiedShuffleSplit. np.random.permutation
 
 ## 12 Key Factors
 * Data qualiy
