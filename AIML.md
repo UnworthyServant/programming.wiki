@@ -1,9 +1,18 @@
+## End-to-End machine learning project
+### 1. Frame the problem and look at the big picture
+* Business objective. Classification/regression. 
+* Select a performance measure. RMSE, MAE
+### Get the data
+* quick check. `df["col"].value_counts()`; `df.hist(bins=50, figsize=(20,15)); plt.show()`
+* create test set. Data snooping bias. pd.cut. StratifiedShuffleSplit
+
 ## 12 Key Factors
 * Data qualiy
 * Automation
 * Monitor, keep up-to-date
 * Algorithm
 * Infra, cloud
+* libs: SciPy, scikit-learn, 
 
 
 
@@ -55,6 +64,7 @@
 * Generalization error: error rate on new cases. Out-of-sample error.
 * Hyperparameter tuning and model selection. Holdout validation, validation set, dev set, cross-validation
 * Data mismatch. Train-dev set
+
 
 
 ## References
