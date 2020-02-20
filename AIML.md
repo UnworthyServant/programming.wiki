@@ -1,10 +1,21 @@
+
 ## End-to-End machine learning project
 ### 1. Frame the problem and look at the big picture
 * Business objective. Classification/regression. 
 * Select a performance measure. RMSE, MAE
-### Get the data
+### 2. Get the data
 * quick check. `df["col"].value_counts()`; `df.hist(bins=50, figsize=(20,15)); plt.show()`
 * create test set. Data snooping bias. pd.cut. StratifiedShuffleSplit. np.random.permutation
+### 3. Explore the data. Discover and visualize the data to gain insights.
+* correlation. Standard correlation coefficient.
+```
+cm=df.corr(); 
+cm["col"].sort_values(ascending=False); 
+from pandas.plotting import scatter_matrix
+scatter_matrix(attr, figsize=(12,8))
+```
+* Experimenting with attribute combinations
+
 
 ## 12 Key Factors
 * Data qualiy
