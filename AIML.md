@@ -6,6 +6,7 @@
 ### 2. Get the data
 * quick check. `df["col"].value_counts()`; `df.hist(bins=50, figsize=(20,15)); plt.show()`
 * create test set. Data snooping bias. pd.cut. StratifiedShuffleSplit. np.random.permutation
+
 ### 3. Explore the data. Discover and visualize the data to gain insights.
 * correlation. Standard correlation coefficient.
 ```
@@ -16,6 +17,12 @@ scatter_matrix(attr, figsize=(12,8))
 ```
 * Experimenting with attribute combinations
 
+### 4. Prepare the data for machine learning algorithms
+* Write functions for all data transformations.
+* Data cleaning. Fix or remove out outliers. Fill in missing values or drop the rows/columns. dropna, fillna, SimpleImputer, statistics_
+* Feature selection. Drop no useful info.
+* Feature engineering. Discretize continuous features. Decompose features (categorical, date). Add promising transformations of features (log(x)). Aggregate features into promising new features.
+* Handling text and categorical attributes. 
 
 ## 12 Key Factors
 * Data qualiy
