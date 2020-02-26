@@ -22,7 +22,10 @@ scatter_matrix(attr, figsize=(12,8))
 * Data cleaning. Fix or remove out outliers. Fill in missing values or drop the rows/columns. dropna, fillna, SimpleImputer, statistics_
 * Feature selection. Drop no useful info.
 * Feature engineering. Discretize continuous features. Decompose features (categorical, date). Add promising transformations of features (log(x)). Aggregate features into promising new features.
+* Feature scaling. Standardize or normalize features.
 * Handling text and categorical attributes. 
+  `OrdinalEncoder; one-hot encoding, dummy attributes, OneHotEncoder`. 
+  Alternatively, you could replace each category with a learnable, low dimensional vector called an embedding. Each category's representation will be learned during training, Representation learning.
 
 ## 12 Key Factors
 * Data qualiy
