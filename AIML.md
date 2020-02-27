@@ -57,6 +57,13 @@ Don't tweak your model after measuring the generalization error: you would just 
 Describe what worked and what did not. List your assumptions and your system's limitations.
 * Ensure your key findings are communicated through beautiful visualizations or easy-to-remember statements.
 
+### 8. Launch, monitor and main maintain your system
+* Automation
+* Beaware of slow degradation: model tend to "rot" as data evolves.
+* Measuring performance may require a human pipeline, crowdsourcing.
+* Also monitor your inputs' quality. Malfunctioning sensor, stale.
+* Retrain your models on a regular basis on fresh data.
+
 ## 12 Key Factors
 * Data qualiy
 * Automation
