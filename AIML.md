@@ -40,6 +40,22 @@ MinMaxScalar, StandardScalar.
 * Better evaluation using cross validation.  
   cross_val_score
 
+### 6. Fine tune the model
+* Grid search. GridSearchCV, best_estimator_, cv_results_. Find out feature
+* Randomized search. RandomizedSearchCV
+* Ensemble methods.
+* Analyze the best models and their errors.  
+best_estimator_.feature_importances_
+* Evaluate your system on the test set. Confidence interval for the generalization error scipy.stats.T.interval  
+Don't tweak your model after measuring the generalization error: you would just start overfitting the test set.
+
+### 7. Present your solution
+* Document what you have done.
+* Story telling presentation.
+* Explain why your solution achieves the business objective.
+* Present interesting points you noticed along the way.  
+Describe what worked and what did not. List your assumptions and your system's limitations.
+* Ensure your key findings are communicated through beautiful visualizations or easy-to-remember statements.
 
 ## 12 Key Factors
 * Data qualiy
