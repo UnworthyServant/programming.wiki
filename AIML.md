@@ -32,6 +32,14 @@ MinMaxScalar, StandardScalar.
 * Handling text and categorical attributes.  
   `OrdinalEncoder; one-hot encoding, dummy attributes, OneHotEncoder`.  
   Alternatively, you could replace each category with a learnable, low dimensional vector called an embedding. Each category's representation will be learned during training, Representation learning.
+* Transformation pipeline. Pipeline
+
+### 5. Select and train a model. Shortlist promising models.
+* LinearRegression, DecisionTreeRegressor, RandomForestRegressor
+* Fix underfitting: Select a more powerful model, feed the training algorithm with better features, reduce constraints on the model.
+* Better evaluation using cross validation.  
+  cross_val_score
+
 
 ## 12 Key Factors
 * Data qualiy
