@@ -1,4 +1,65 @@
 
+
+## 12 Key Factors
+* Data qualiy
+* Automation
+* Monitor, keep up-to-date
+* Algorithm
+* Infra, cloud
+* libs: SciPy, scikit-learn, 
+
+
+
+## Fundamentals of machine learning
+### What is machine learning?
+* The science (and art) of programming computers so that they can learn from data.
+* Field of study that gives computers the ability to learn without be explicitly programmed.
+* A computer program is said to learn from experience E with respect to some task T and some performance measure P, if its performance on T, as measured by P, improves with experience E.
+
+### Machine learning is great for
+* Problems for which existing solutions require a lot of fine-tuning or long list of rules.
+* Complex problems for which using a traditional approach yields no good solution.
+* Fluctuating environments.
+* Getting insights about complex problems and large amounts of data.
+
+### Examples of applications
+* Analyzing images of products on a production line to automatically classify them.
+* Detecting tumors in brain scans.
+* Automatically classify news articles.
+* Automatically flagging offensive comments on discussion forums.
+* Summarizing long documents automatically.
+* Creating a chatbot or a personal assistant.
+* Forecasting your company's revenue next year based on many performance matrics.
+* Making your app react to voice commands.
+* Detecting credit card fraud.
+* Segmenting clients based on their purchases so that you can design a different marketing strategy for each segment.
+* Representing a complex high-dimensional dataset in a clear and insightful diagram.
+* Building an intelligent bot for a game.
+
+### Type of machine learning systems
+* Supervised/Unsupervised learning
+* Semisupervised learning. Photo
+* Reinforcement learning. Agent, rewards/penalties, best strategy/policy.
+* Batch and online learning. Out-of-core learning. Incremental learning. Learning rate.
+* Instant-based versus model-based learning. Generalize.
+
+### Main challenges of machine learning
+* Insufficient quantity of training data. The ureasonable effectiveness of data.
+* Nonrepresentative training data. Sampling noise, sampling bias.
+* Poor-quality data
+* Irrelevant features. Feature engineering: feature selection, feature extraction, create new features by gathering new data.
+* Overfitting the training data. 
+ * Regularization: Constraining a model to make it simpler and reduce the risk of overfitting. 
+  * Solutions: simplify the model by selecting one with fewer parameters; gather more training data; Reduce the noise in the training data.
+  * Hyperparameter: The amount of regulazition to apply during learning.
+* Underfitting the training data.
+
+### Testing and validating
+* Generalization error: error rate on new cases. Out-of-sample error.
+* Hyperparameter tuning and model selection. Holdout validation, validation set, dev set, cross-validation
+* Data mismatch. Train-dev set
+
+
 ## End-to-End machine learning project
 ### 1. Frame the problem and look at the big picture
 * Business objective. Classification/regression. 
@@ -63,67 +124,6 @@ Describe what worked and what did not. List your assumptions and your system's l
 * Measuring performance may require a human pipeline, crowdsourcing.
 * Also monitor your inputs' quality. Malfunctioning sensor, stale.
 * Retrain your models on a regular basis on fresh data.
-
-## 12 Key Factors
-* Data qualiy
-* Automation
-* Monitor, keep up-to-date
-* Algorithm
-* Infra, cloud
-* libs: SciPy, scikit-learn, 
-
-
-
-## Fundamentals of machine learning
-### What is machine learning?
-* The science (and art) of programming computers so that they can learn from data.
-* Field of study that gives computers the ability to learn without be explicitly programmed.
-* A computer program is said to learn from experience E with respect to some task T and some performance measure P, if its performance on T, as measured by P, improves with experience E.
-
-### Machine learning is great for
-* Problems for which existing solutions require a lot of fine-tuning or long list of rules.
-* Complex problems for which using a traditional approach yields no good solution.
-* Fluctuating environments.
-* Getting insights about complex problems and large amounts of data.
-
-### Examples of applications
-* Analyzing images of products on a production line to automatically classify them.
-* Detecting tumors in brain scans.
-* Automatically classify news articles.
-* Automatically flagging offensive comments on discussion forums.
-* Summarizing long documents automatically.
-* Creating a chatbot or a personal assistant.
-* Forecasting your company's revenue next year based on many performance matrics.
-* Making your app react to voice commands.
-* Detecting credit card fraud.
-* Segmenting clients based on their purchases so that you can design a different marketing strategy for each segment.
-* Representing a complex high-dimensional dataset in a clear and insightful diagram.
-* Building an intelligent bot for a game.
-
-### Type of machine learning systems
-* Supervised/Unsupervised learning
-* Semisupervised learning. Photo
-* Reinforcement learning. Agent, rewards/penalties, best strategy/policy.
-* Batch and online learning. Out-of-core learning. Incremental learning. Learning rate.
-* Instant-based versus model-based learning. Generalize.
-
-### Main challenges of machine learning
-* Insufficient quantity of training data. The ureasonable effectiveness of data.
-* Nonrepresentative training data. Sampling noise, sampling bias.
-* Poor-quality data
-* Irrelevant features. Feature engineering: feature selection, feature extraction, create new features by gathering new data.
-* Overfitting the training data. 
- * Regularization: Constraining a model to make it simpler and reduce the risk of overfitting. 
-  * Solutions: simplify the model by selecting one with fewer parameters; gather more training data; Reduce the noise in the training data.
-  * Hyperparameter: The amount of regulazition to apply during learning.
-* Underfitting the training data.
-
-### Testing and validating
-* Generalization error: error rate on new cases. Out-of-sample error.
-* Hyperparameter tuning and model selection. Holdout validation, validation set, dev set, cross-validation
-* Data mismatch. Train-dev set
-
-
 
 ## References
 * Artificial Intelligence: Foundations of Computational Agents, with Python resources. https://artint.info/index.html
