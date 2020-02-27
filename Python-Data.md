@@ -1,4 +1,5 @@
 ## pandas
+* df[c].unique()
 * df.iloc[:, :-1].values; iloc[:, -1]; [[]] get df back
 * df.info(), df.describe()
 * df.index
