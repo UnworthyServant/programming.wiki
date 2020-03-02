@@ -3,6 +3,7 @@
 
 ## Topics
 * API: https://realpython.com/tutorials/api/
+* UI: wxPython, PyQt5
 * f-string: https://realpython.com/python-f-strings/
 * Web scraping. Static: requests, beautifulsoup. Dynamic: selenium WebDriver
 * concurrency in python, ThreadPool
