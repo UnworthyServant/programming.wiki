@@ -3,6 +3,14 @@
 * SGD: Stochastic gradient descent. SGDClassifier
 ### Performance measures
 * Measuring accuracy using cross-validation. cross_val_score(), K-fold
+* Confusion matrix. cross_val_predict(), confusion_matrix().  
+Each row in a confusion matrix represents an actual class, while each column represents a predicted class. The first row, negative class, the second row positive class.
+* precision: The accuracy of the positive predictions, =TP/(TP+FP). 
+* recall, also called sensitivity or the true positive rate (TPR), The ratio of positive instances that are correctly detected by the classifier, =TP/(TP+FN).
+* Precission and recall. precision_score, recall_score, f1_score. 
+* Precision/recall trade-off. Decision threshold. decision_function() returns score.
+* precision, recalls, threshold = precision_recall_curve(). threshold[np.argmax(precision>=0.90)]. 
+
 
 
 ## 12 Key Factors
