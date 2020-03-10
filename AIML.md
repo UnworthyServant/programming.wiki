@@ -1,3 +1,8 @@
+## Classification
+### Training a binary classifier
+* SGD: Stochastic gradient descent. SGDClassifier
+### Performance measures
+* Measuring accuracy using cross-validation. cross_val_score(), K-fold
 
 
 ## 12 Key Factors
