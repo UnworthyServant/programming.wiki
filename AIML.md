@@ -1,6 +1,7 @@
 ## Classification
 ### Training a binary classifier
 * SGD: Stochastic gradient descent. SGDClassifier
+* RandomForestClassifier
 ### Performance measures
 * Measuring accuracy using cross-validation. cross_val_score(), K-fold
 * Confusion matrix. cross_val_predict(), confusion_matrix().  
@@ -10,6 +11,15 @@ Each row in a confusion matrix represents an actual class, while each column rep
 * Precission and recall. precision_score, recall_score, f1_score. 
 * Precision/recall trade-off. Decision threshold. decision_function() returns score.
 * precision, recalls, threshold = precision_recall_curve(). threshold[np.argmax(precision>=0.90)]. 
+* The ROC Curve: Receiver operating characteristic. fpr, tpr, thresholds = roc_curve(). 
+* AUC: Area and the curve. roc_auc_score()
+* Prefer the PR curve whenever the positive class is rare or when you care more about the false positive than the false negative. Otherwise, use the ROC curve.
+
+### Multiclass Classification
+* one-versus-the-rest(OvR) strategy, one-versus-all
+* one-versus-one, OvO strategy
+* svm.SVC, decision_function(), classes_
+* OneVsOneClassifier, OneVsRestClassifier(SVC())
 
 
 
