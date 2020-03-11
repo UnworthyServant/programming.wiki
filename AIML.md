@@ -21,6 +21,11 @@ Each row in a confusion matrix represents an actual class, while each column rep
 * svm.SVC, decision_function(), classes_
 * OneVsOneClassifier, OneVsRestClassifier(SVC())
 
+### Error Analysis
+* plt.matshow(conf_mx, cmap=plt.cm.gray)
+### Multilabel Classification
+* KNeighborsClassifier
+### Multioutput Classification
 
 
 ## 12 Key Factors
